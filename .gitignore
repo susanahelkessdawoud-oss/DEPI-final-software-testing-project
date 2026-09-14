@@ -1,0 +1,22 @@
+# Java / Maven (automation module)
+automation/target/
+*.class
+
+# Test output
+automation/test-output/
+**/screenshots/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node (if any tooling gets added later, e.g. newman)
+node_modules/

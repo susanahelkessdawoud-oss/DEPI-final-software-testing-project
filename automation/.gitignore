@@ -1,0 +1,25 @@
+# Compiled class files
+*.class
+
+# Maven
+target/
+
+# Log files
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Test output
+test-output/
+reports/*.html
+screenshots/
+
+# OS files
+.DS_Store
+Thumbs.db
