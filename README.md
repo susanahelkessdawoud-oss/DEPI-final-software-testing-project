@@ -194,4 +194,10 @@ See "CI/CD" above and `.github/workflows/selenium-tests.yml`.
 
 ## Team
 
-_Add team member names/roles here._
+QC engineers listed in `TestPlan.pdf`: Aya Hany Mohamed Fahim, Ahmed Hussien Sayed, Merna Mostafa Sobhy and Susanah Elkess Dawoud.
+
+**Susanah Elkess Dawoud:** manual test cases for the Login module (see `manual-testing/Manual_Test_Cases.xlsx`).
+
+## Note on the presentation
+
+The team's graduation presentation describes testing of automationexercise.com. This repository is the latest version of the project files we have and targets the LambdaTest E-Commerce Playground.
