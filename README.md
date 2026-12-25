@@ -2,7 +2,7 @@
 
 Multi-platform QA project for the **LambdaTest E-Commerce Playground** (an OpenCart-based
 demo storefront), covering manual testing, UI automation, API testing, database testing,
-BDD documentation, reporting, and CI/CD.
+BDD documentation and reporting.
 
 > **Status at a glance:** Manual testing and the existing (AutomationExercise) API test suite
 > are complete, executed, and have real recorded results. Database validation, the
@@ -18,7 +18,7 @@ Playground as defined in `TestPlan.pdf`. It combines work carried out over the l
 project: an initial round of manual and API testing (executed, with real results and logged
 defects), followed by a continuation phase that filled in the previously-missing database
 testing, BDD specifications, Selenium automation framework, Postman collection, execution
-reporting, CI/CD pipeline, and final documentation.
+reporting and final documentation.
 
 ## Testing Scope
 
@@ -28,7 +28,6 @@ reporting, CI/CD pipeline, and final documentation.
 4. Database Testing → OpenCart Database
 5. Reporting
 6. GitHub
-7. CI/CD
 
 ## Applications Under Test
 
@@ -50,7 +49,6 @@ they're kept separate.
 - **UI automation:** Java 11, Selenium WebDriver, TestNG, Maven, Page Object Model,
   WebDriverManager, ExtentReports
 - **BDD documentation:** Gherkin feature files
-- **CI/CD:** GitHub Actions
 
 ## Project Structure
 
@@ -114,7 +112,7 @@ Two bodies of work, kept intentionally separate — see `api-testing/API_Scope_N
 
 - **AutomationExercise API** (`api-testing/API_Test_Cases.xlsx`) — 29 cases, already executed
   (10 passed / 19 failed), with defects in `api-testing/API_Bug_Reports.xlsx`.
-- **Fake Store API** (`api-testing/postman/`) — new Postman collection (19 requests across
+- **Fake Store API** (`api-testing/postman/`) — new Postman collection (15 requests across
   Products, Carts, Users, Authentication, Negative Tests) aligned with the Test Plan. Not yet
   executed in this environment.
 
@@ -161,13 +159,6 @@ formula-driven pass/fail/not-executed breakdown across every testing type in thi
 - `reports/Test_Completion_Report.pdf` — includes the exit-criteria evaluation against
   TestPlan.pdf (**exit criteria are currently "Not fully satisfied"** — see the report for why).
 
-## CI/CD — GitHub Actions
-
-`.github/workflows/selenium-tests.yml` checks out the repo, sets up Java + Maven + Chrome, runs
-the TestNG suite headlessly, and uploads the TestNG and ExtentReports HTML reports as build
-artifacts. It has been authored but not yet run on a real GitHub Actions runner from this
-environment — validate it on your first push.
-
 ## How to Run Automation
 
 ```bash
@@ -187,10 +178,6 @@ DEPI API Environment, and run the collection.
 Run the statements in `database-testing/SQL_Queries_OpenCart.sql` against a real OpenCart
 MySQL database, then record actual results and status in
 `database-testing/DB_Validation_Scenarios.xlsx`.
-
-## GitHub Actions
-
-See "CI/CD" above and `.github/workflows/selenium-tests.yml`.
 
 ## Team
 
