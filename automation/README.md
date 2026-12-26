@@ -52,12 +52,10 @@ To run headless (e.g. on a machine without a display), set `headless=true` in
 `src/test/resources/config.properties`, or override the `browser`/`headless`
 values used by `DriverFactory`.
 
-## How CI/CD works
+## CI/CD
 
-See `.github/workflows/selenium-tests.yml` at the repository root. On every
-push/PR it checks out the repo, sets up Java + Maven, runs `mvn test` in
-headless Chrome, and uploads the ExtentReports HTML and TestNG output as
-build artifacts.
+This repository has no CI/CD configuration. The suite is meant to be run manually with
+`mvn clean test`; it has not been executed yet.
 
 ## Manual-to-automation traceability
 

@@ -92,10 +92,6 @@ DEPI-Software-Testing-Project/
 │   ├── Full_Execution_Report.xlsx
 │   └── Test_Completion_Report.pdf
 │
-├── .github/
-│   └── workflows/
-│       └── selenium-tests.yml
-│
 └── documentation/
     └── jira.pdf
 ```
@@ -159,6 +155,9 @@ formula-driven pass/fail/not-executed breakdown across every testing type in thi
 - `reports/Test_Completion_Report.pdf` — includes the exit-criteria evaluation against
   TestPlan.pdf (**exit criteria are currently "Not fully satisfied"** — see the report for why).
 
+Note: `reports/Test_Completion_Report.pdf` refers to CI/CD. That does not reflect the current
+contents of this repository, which has no CI/CD configuration.
+
 ## How to Run Automation
 
 ```bash
@@ -188,3 +187,8 @@ QC engineers listed in `TestPlan.pdf`: Aya Hany Mohamed Fahim, Ahmed Hussien Say
 ## Note on the presentation
 
 The team's graduation presentation describes testing of automationexercise.com. This repository is the latest version of the project files we have and targets the LambdaTest E-Commerce Playground.
+
+## Future work
+
+Run the database validation scenarios, the Fake Store API Postman collection and the
+Selenium suite, which are in the repository but not yet executed, and record the results.
